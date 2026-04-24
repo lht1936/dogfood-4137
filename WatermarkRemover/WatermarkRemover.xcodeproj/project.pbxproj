@@ -8,7 +8,6 @@
 
 /* Begin PBXBuildFile section */
 		600000000000000100000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 600000000000000000000001 /* AppDelegate.swift */; };
-		600000000000000100000002 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 600000000000000000000002 /* SceneDelegate.swift */; };
 		600000000000000100000003 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 600000000000000000000003 /* ViewController.swift */; };
 		600000000000000100000004 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 600000000000000000000004 /* Assets.xcassets */; };
 		600000000000000100000005 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 600000000000000000000005 /* LaunchScreen.storyboard */; };
@@ -16,7 +15,6 @@
 
 /* Begin PBXFileReference section */
 		600000000000000000000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		600000000000000000000002 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		600000000000000000000003 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		600000000000000000000004 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		600000000000000000000005 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
@@ -47,7 +45,6 @@
 			isa = PBXGroup;
 			children = (
 				600000000000000000000001 /* AppDelegate.swift */,
-				600000000000000000000002 /* SceneDelegate.swift */,
 				600000000000000000000003 /* ViewController.swift */,
 				600000000000000000000004 /* Assets.xcassets */,
 				600000000000000000000005 /* LaunchScreen.storyboard */,
@@ -136,7 +133,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				600000000000000100000001 /* AppDelegate.swift in Sources */,
-				600000000000000100000002 /* SceneDelegate.swift in Sources */,
 				600000000000000100000003 /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -272,7 +268,6 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = WatermarkRemover/Info.plist;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = NO;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -301,7 +296,6 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = WatermarkRemover/Info.plist;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = NO;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
